@@ -48,8 +48,7 @@
 
 #### 01　BW-Med · 医疗模型微调训练与多卡推理部署
 
-**技术栈**：`LLaMA-Factory` `DeepSpeed` `vLLM` `CUDA` `NCCL` `A100`<br>
-**方法与算法**：`LoRA` `SFT` `DPO` `ORPO` `ZeRO-3` `张量并行`
+`LLaMA-Factory` `DeepSpeed` `vLLM` `CUDA` `NCCL` `A100` `LoRA` `SFT` `DPO` `ORPO` `ZeRO-3` `张量并行`
 
 面向高原疾病辅助诊断与多轮问诊，基于 Qwen3.8-27B 研究不同后训练策略对主要诊断识别和多病种判断的影响。
 
@@ -60,8 +59,7 @@
 
 #### 02　[PDP](https://github.com/zhangqiaoer/PDP) · 缺失模态下的情感分析
 
-**技术栈**：`PyTorch` `Self-MM`<br>
-**方法与算法**：`Prompt Tuning` `知识蒸馏` `SCD` `NCD`
+`PyTorch` `Self-MM` `Prompt Tuning` `知识蒸馏` `SCD` `NCD`
 
 基于 Self-MM，在 CMU-MOSI、CMU-MOSEI 和 CH-SIMS 上研究文本、音频或视觉信号缺失时，如何保留情感判断所需的信息。
 
@@ -71,8 +69,7 @@
 
 #### 03　[Emotion-RL](https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b) · 多模态情感理解后训练
 
-**技术栈**：`PyTorch` `Transformers` `MiniGPT-4`<br>
-**方法与算法**：`LoRA` `SFT` `GRPO` `组内相对优势估计` `多目标奖励`
+`PyTorch` `Transformers` `MiniGPT-4` `LoRA` `SFT` `GRPO` `组内相对优势估计` `多目标奖励`
 
 基于 Emotion-LLaMA 接入 Qwen，在 CH-SIMS 多模态情感任务中，研究如何同时约束情感判断、回答语义与输出格式。
 
@@ -83,8 +80,7 @@
 
 #### 04　[MedicalQuality](https://github.com/zhangqiaoer/MedicalQuality) · 病历质控智能体的证据核验模块
 
-**技术栈**：`FastAPI` `Pydantic` `Gradio`<br>
-**方法与算法**：`规则校验` `分批推理` `原文证据定位` `药名候选召回`
+`FastAPI` `Pydantic` `Gradio` `规则校验` `分批推理` `原文证据定位` `药名候选召回`
 
 病历中的诊断、手术和用药依据分散在多份文书中。质控模块需要让每条判断都能追溯到原文，并区分证据冲突与证据不足。
 
@@ -93,8 +89,7 @@
 
 #### 05　病历数据治理 · 大模型异步批处理
 
-**技术栈**：`Python` `Pandas`<br>
-**方法与算法**：`去标识化` `提示词约束` `滚动并发` `超时隔离` `断点续跑`
+`Python` `Pandas` `去标识化` `提示词约束` `滚动并发` `超时隔离` `断点续跑`
 
 为构建医疗模型训练语料，需要批量移除病历中的身份信息，同时保留检验数值、阴性记录和用药剂量，并控制长请求对整批任务的影响。
 
@@ -106,8 +101,7 @@
 
 #### 06　[Text-to-ICD](https://github.com/zhangqiaoer/Text-to-ICD) · 临床编码检索与受限选码
 
-**技术栈**：`SQLite` `Milvus`<br>
-**方法与算法**：`精确匹配` `BM25` `向量检索` `RRF` `候选重排` `受限选码`
+`SQLite` `Milvus` `精确匹配` `BM25` `向量检索` `RRF` `候选重排` `受限选码`
 
 临床描述中的部位、侧别和检查状态可能散落在相邻语句中。系统需要结合上下文定位标准编码，并给出对应的医保映射和原文依据。
 
@@ -117,8 +111,7 @@
 
 #### 07　智能办公文档系统 · 多格式文档问答与写作辅助
 
-**技术栈**：`LangChain` `ChromaDB` `DashScope` `FastAPI`<br>
-**方法与算法**：`三级分块` `BM25` `向量检索` `HyDE` `候选重排`
+`LangChain` `ChromaDB` `DashScope` `FastAPI` `三级分块` `BM25` `向量检索` `HyDE` `候选重排`
 
 办公文档中的专有名词需要精确匹配，而用户提问常与原文措辞不同。系统为文档问答和辅助写作提供共用的原文检索服务。
 
@@ -129,8 +122,7 @@
 
 #### 08　Geo-GraphQA · 地灾知识图谱问答与检索优化
 
-**技术栈**：`Neo4j` `ChromaDB` `Dify`<br>
-**方法与算法**：`Text-to-Cypher` `实体链接` `受控多跳检索` `BGE-M3` `Cross-Encoder 重排`
+`Neo4j` `ChromaDB` `Dify` `Text-to-Cypher` `实体链接` `受控多跳检索` `BGE-M3` `Cross-Encoder 重排`
 
 地灾问答需要沿图谱关系追溯事实。初版 [Text-to-Cypher](https://github.com/zhangqiaoer/Text-to-cypher) 在复杂问法下容易选错节点标签或写反关系方向，生成和纠错也会拉长响应时间。
 
