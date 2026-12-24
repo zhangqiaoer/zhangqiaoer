@@ -35,7 +35,7 @@
 
   <text x="84" y="142" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="58" font-weight="800" fill="#F8FAFC">张媛 <tspan fill="#60A5FA" font-size="34" font-weight="700">Yuan Zhang</tspan></text>
 
-  <text x="86" y="184" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="19" fill="#CBD5E1">LLM Post-Training · Alignment (SFT / DPO / GRPO) · vLLM Serving · Multimodal Sentiment</text>
+  <text x="86" y="184" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="19" fill="#CBD5E1">LLM Post-Training · Knowledge Distillation · vLLM Serving</text>
 
   <g font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">
     <rect x="86" y="212" width="150" height="30" rx="15" fill="#0F1B2E" stroke="#60A5FA" stroke-opacity="0.5"/>
