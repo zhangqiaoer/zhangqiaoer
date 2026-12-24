@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Yuan Zhang - LLM Post-Training and Inference">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070D18"/>
+      <stop offset="55%" stop-color="#0B1626"/>
+      <stop offset="100%" stop-color="#0A1F22"/>
+    </linearGradient>
+    <linearGradient id="accentD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glowD1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowD2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotsD" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#E2E8F0" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bgD)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#dotsD)"/>
+  <circle cx="1010" cy="60" r="210" fill="url(#glowD1)"/>
+  <circle cx="1130" cy="250" r="200" fill="url(#glowD2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#E2E8F0" stroke-opacity="0.10"/>
+
+  <rect x="56" y="52" width="6" height="196" rx="3" fill="url(#accentD)"/>
+
+  <text x="86" y="78" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#2DD4BF">M.S. @ CCNU · LLM POST-TRAINING &amp; INFERENCE</text>
+
+  <text x="84" y="142" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="58" font-weight="800" fill="#F8FAFC">张媛 <tspan fill="#60A5FA" font-size="34" font-weight="700">Yuan Zhang</tspan></text>
+
+  <text x="86" y="184" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="19" fill="#CBD5E1">LLM Post-Training · Alignment (SFT / DPO / GRPO) · vLLM Serving · Multimodal Sentiment</text>
+
+  <g font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">
+    <rect x="86" y="212" width="150" height="30" rx="15" fill="#0F1B2E" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="161" y="232" text-anchor="middle" fill="#93C5FD">Qwen / LLaMA 微调</text>
+
+    <rect x="248" y="212" width="168" height="30" rx="15" fill="#0F1B2E" stroke="#2DD4BF" stroke-opacity="0.5"/>
+    <text x="332" y="232" text-anchor="middle" fill="#5EEAD4">vLLM 多卡张量并行</text>
+
+    <rect x="428" y="212" width="122" height="30" rx="15" fill="#0F1B2E" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="489" y="232" text-anchor="middle" fill="#A5B4FC">DPO / ORPO / GRPO</text>
+
+    <rect x="562" y="212" width="176" height="30" rx="15" fill="#0F1B2E" stroke="#FBBF24" stroke-opacity="0.5"/>
+    <text x="650" y="232" text-anchor="middle" fill="#FCD34D">ESWA 一区 TOP 在投</text>
+  </g>
+
+  <g font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+    <rect x="800" y="56" width="344" height="188" rx="16" fill="#0B1626" fill-opacity="0.80" stroke="#E2E8F0" stroke-opacity="0.12"/>
+    <text x="828" y="92" font-size="13" font-weight="700" letter-spacing="1.5" fill="#94A3B8">SELECTED RESULTS</text>
+
+    <text x="828" y="128" font-size="17" font-weight="800" fill="#F8FAFC">0.8382</text>
+    <text x="900" y="128" font-size="13" fill="#CBD5E1">诊断 F1（单诊断+问答+身份）</text>
+
+    <text x="828" y="160" font-size="17" font-weight="800" fill="#F8FAFC">117,251</text>
+    <text x="900" y="160" font-size="13" fill="#CBD5E1">病历结构化 · 96.5% 通过</text>
+
+    <text x="828" y="192" font-size="17" font-weight="800" fill="#F8FAFC">−43.9%</text>
+    <text x="900" y="192" font-size="13" fill="#CBD5E1">图谱问答平均耗时 8.48s→4.76s</text>
+
+    <text x="828" y="224" font-size="17" font-weight="800" fill="#F8FAFC">6</text>
+    <text x="856" y="224" font-size="13" fill="#CBD5E1">开源仓库 · PDP / Emotion-RL / Text-to-ICD 等</text>
+  </g>
+</svg>
