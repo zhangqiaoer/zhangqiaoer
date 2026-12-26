@@ -38,11 +38,9 @@
 
 **实验设置：** 基于 Emotion-LLaMA / MiniGPT-v2 架构与 Qwen2.5-1.5B-Instruct，采用 LoRA 进行参数高效微调；以 CMU-MOSI、CMU-MOSEI 为主要实验语料，支持 CH-SIMS 中文任务适配。
 
-<img src="./assets/policy-method.svg" width="100%" alt="SFT cold start, group rollout, task and semantic reward feedback, and GRPO or SDPO policy update" />
-
 - **多模态感知建模：** 将音频和视觉特征映射至语言模型空间，通过缺失模态语义想象与结构化情感预测构建可解释推理任务。
 - **奖励设计：** 融合情感任务效用、语义一致性与结构化输出约束，通过组内相对优势优化采样策略。
-- **后训练算法：** 实现标准 Clip-GRPO、冻结参考策略 GRPO、反馈条件化自蒸馏（SDPO）等独立训练路线，支持候选样本、token 级概率与蒸馏目标分析。
+- **后训练算法：** 组织 SFT 冷启动 → 组内候选采样 → 奖励反馈 → 策略更新的训练闭环，实现标准 Clip-GRPO、冻结参考策略 GRPO 与反馈条件化 SDPO 等独立训练路线。
 
 **方法标签：** `SFT` `LoRA` `GRPO` `SDPO` `Reward Shaping`  
 **技术栈：** `Python` `PyTorch` `Transformers` `PEFT` `CUDA`
