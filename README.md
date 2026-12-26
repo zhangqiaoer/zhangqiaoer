@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Yuan Zhang — AI Research &amp; Engineering, animated latent space" src="./assets/hero-light.svg" width="100%" />
-</picture>
+<img src="./assets/hero.svg" width="100%" alt="Yuan Zhang — AI Research and Engineering, animated latent space" />
 
 <p align="center"><strong>张媛 · Yuan Zhang</strong> &nbsp;·&nbsp; M.S. @ CCNU &nbsp;·&nbsp; Algorithm Intern @ PKU-WIAI (2026)</p>
 <p align="center"><a href="#研究方向">研究方向</a> &nbsp;·&nbsp; <a href="#核心研究与系统实践">核心项目</a> &nbsp;·&nbsp; <a href="#工程实践">工程实践</a> &nbsp;·&nbsp; <a href="#教育经历与荣誉">教育经历</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a></p>
@@ -25,12 +21,13 @@
 <a href="https://github.com/zhangqiaoer/PDP"><img src="./assets/card-pdp.svg" width="100%" alt="PDP: 87.17% Acc-2, 87.12% F1 on CMU-MOSI text-only input" /></a>
 <h3><a href="https://github.com/zhangqiaoer/PDP">PDP</a> · Knowledge Distillation</h3>
 <p>构建提示引导的缺失状态恢复与多层次教师—学生蒸馏框架，通过样本级语义一致性与邻域结构对齐实现有效知识迁移；围绕拒绝状态设计结构化建模、状态校验与蒸馏目标的独立机制验证。</p>
+<p>CMU-MOSI 多种子评估：<strong>87.17% Acc-2 / 87.12% F1</strong>（仅文本输入）。</p>
 <p><code>Teacher–Student</code> <code>Representation Alignment</code> <code>PyTorch</code></p>
 </td>
 <td width="50%" valign="top">
 <img src="./assets/card-bwmed.svg" width="100%" alt="BW-Med: 27B model, four A100 80GB GPUs, tensor parallelism 4, aggregate 320GB GPU capacity" />
 <h3>BW-Med · Distributed LLM Serving</h3>
-<p>构建 27B 级领域模型后训练、权重合并与分布式推理服务的完整链路，基于 vLLM 张量并行部署，利用 KV Cache 管理、Continuous Batching 与 Prefill/Decode 调度机制组织推理服务，以 TTFT、TPOT 和吞吐量为性能评估维度。</p>
+<p>打通 27B 模型领域后训练、权重合并与 TP=4 的 vLLM 推理服务，利用 KV Cache、Continuous Batching 与 Prefill/Decode 调度机制，并将 TTFT、TPOT 与吞吐量纳入性能分析维度。</p>
 <p><strong>71.9% → 77.5%</strong> 主诊断准确率（SFT vs ORPO，同批 757 条测试样本）。</p>
 <p><code>LoRA</code> <code>DPO / ORPO</code> <code>vLLM</code> <code>TP=4</code></p>
 </td>
