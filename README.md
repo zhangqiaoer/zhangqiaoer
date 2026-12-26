@@ -1,147 +1,92 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="张媛 · Yuan Zhang — LLM Post-Training, Distillation & Inference" src="./assets/hero-light.svg" width="100%" />
+  <img alt="Yuan Zhang — LLM post-training, knowledge transfer and efficient inference" src="./assets/hero-light.svg" width="100%" />
 </picture>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CCNU-M.S.%20in%20Computer%20Science-4F46E5?style=flat-square" alt="CCNU · M.S. in Computer Science" />
-  <img src="https://img.shields.io/badge/Huawei%20Cup-National%202nd%20Prize-B45309?style=flat-square" alt="华为杯研究生数学建模竞赛国家二等奖" />
-  <a href="mailto:zhangqiao5e5e@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-0D9488?style=flat-square" alt="Email" /></a>
+  <b>张媛 · Yuan Zhang</b> &nbsp; · &nbsp; M.S. @ CCNU &nbsp; · &nbsp; Algorithm Intern @ PKU-WIAI (2026)
 </p>
-
 <p align="center">
-  <a href="#01--核心结果">核心结果</a> &nbsp;·&nbsp;
-  <a href="#02--研究关注">研究关注</a> &nbsp;·&nbsp;
-  <a href="#03--项目详情">项目详情</a> &nbsp;·&nbsp;
-  <a href="#04--经历与荣誉">经历与荣誉</a> &nbsp;·&nbsp;
-  <a href="#05--技术栈">技术栈</a>
+  <a href="#current-focus">Current Focus</a> &nbsp; · &nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
+  <a href="#experience--honors">Experience</a> &nbsp; · &nbsp;
+  <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a>
 </p>
 
-**张媛（Yuan Zhang）**｜华中师范大学计算机科学与技术硕士（2025.09–2028.06）｜北京大学武汉人工智能研究院大模型算法实习生（2026.07–2026.12）
+I work on **LLM post-training, knowledge distillation and reliable inference systems**, with research in incomplete multimodal learning and hands-on experience in distributed model training and serving.
 
-研究关注 **大模型后训练与知识蒸馏**，实践覆盖 **医疗模型对齐与多卡推理、多模态缺失表征学习、RAG / GraphRAG**；重视在明确数据范围与测试条件下报告模型表现，并兼顾服务延迟和工程稳定性。
+我关注如何提取、构造与利用有效的训练监督信号，以及如何将模型训练、评估与推理服务连接成可验证的闭环。
 
-## 01 / 核心结果
+## Current Focus
 
-| 方向 | 测试条件 | 结果 |
+**Speculative Decoding & On-Policy Distillation** · [AIHT 2027 / 课题 1.2](https://yinchao-ms-aiht2027.ms.show/1.2.html)
+
+面向投机解码在线蒸馏，探索目标模型拒绝状态的提取、对齐与复用：
+
+- **State extraction** — 分离接受前缀、首个拒绝位置及未采用后缀，明确 token 与隐藏状态的对应关系。
+- **Distillation** — 研究验证反馈如何形成草稿模型的监督信号；已开展独立的受控合成基准机制验证，真实 vLLM 与 Speculators 接入尚待完成。
+- **Evaluation** — 计划建立可复现的参数更新、接受率、延迟及状态导出开销评测。
+
+## Selected Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>BW-Med · LLM Post-Training</h3>
+<p><code>SFT</code> <code>DPO</code> <code>ORPO</code> <code>vLLM</code></p>
+<p>基于 Qwen3.8-27B 构建医疗领域后训练、权重合并和四卡 A100 张量并行推理链路。</p>
+<p><b>71.9% → 77.5%</b> 主要诊断准确率（SFT vs ORPO，同一批 757 条测试样本）；全部诊断任务差异较小。</p>
+<p>PKU-WIAI · 实习项目</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zhangqiaoer/PDP">PDP · Knowledge Distillation</a></h3>
+<p><code>PyTorch</code> <code>Prompt Tuning</code> <code>Teacher–Student</code></p>
+<p>面向缺失模态情感分析，通过提示引导表征恢复与样本级、邻域级蒸馏实现跨模态知识迁移。</p>
+<p><b>87.17% Acc-2 / 87.12% F1</b>（CMU-MOSI，仅文本，多种子均值）；DP 基线 Acc-2 86.73%。</p>
+<p>Research implementation</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b">Emotion-RL · Multimodal Post-Training</a></h3>
+<p><code>Transformers</code> <code>LoRA</code> <code>GRPO</code></p>
+<p>结合多模态输入与结构化推理，构建 SFT 冷启动、任务/语义/格式奖励及强化学习训练路线。</p>
+<p><b>3 training entry points</b> — GRPO、带参考模型的 GRPO、SDPO；独立测试候选评分与策略目标。</p>
+<p>Research implementation</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zhangqiaoer/semantic-graph-query">Geo-GraphQA · Semantic Graph Query</a></h3>
+<p><code>Neo4j</code> <code>GraphRAG</code> <code>Retrieval</code></p>
+<p>从自由生成 Cypher 转向图谱实体链接、参数化只读查询与受控多跳证据检索。</p>
+<p><b>8.48 s → 4.76 s</b> 平均响应耗时（同批 110 题对照，−43.9%）；P95 降至 7.07 s。</p>
+<p><a href="https://github.com/zhangqiaoer/Text-to-cypher">Text-to-Cypher baseline →</a></p>
+</td>
+</tr>
+</table>
+
+### Engineering
+
+| Project | Contribution |
+| :--- | :--- |
+| [Text-to-ICD](https://github.com/zhangqiaoer/Text-to-ICD) | 临床编码检索 · BM25 / 向量融合 · 受限选码 · 49,389 条编码记录 |
+| [MedicalQuality](https://github.com/zhangqiaoer/MedicalQuality) | 病历证据链质控 · 15 类病历区块 · 规则和模型协同核验 |
+| Clinical Data Pipeline | 异步大模型批处理 · 断点续跑 · 117,251 条记录中 113,094 条（96.5%）通过程序检查，非人工医学质量验收 |
+| Document Intelligence | 多级文档切分 · 混合检索 · HyDE · 流式问答与写作辅助 |
+
+## Experience & Honors
+
+- **华中师范大学 · 计算机科学与技术硕士**（2025.09–2028.06）
+- **北京大学武汉人工智能研究院 · 大模型算法实习生**（2026.07–2026.12）
+- **湖北大学 · 信息安全学士**（2021.09–2025.06），专业排名 2/100
+- **华为杯中国研究生数学建模竞赛国家二等奖** · 蓝桥杯软件赛省二等奖 · 湖北省大学生数学竞赛省三等奖
+
+## Technical Stack
+
+| Training & Alignment | Inference & Systems | Retrieval & Engineering |
 | :--- | :--- | :--- |
-| **医疗模型后训练** | BW-Med · Qwen3.8-27B · 同一批 757 条主要诊断样本 | SFT / DPO / ORPO 准确率 **71.9% / 74.5% / 77.5%**，ORPO 比 SFT 高 **5.6 个百分点** |
-| **缺失模态蒸馏** | PDP · CMU-MOSI 仅文本 · 多种子均值 | 二分类准确率 **87.17%**（DP 基线 86.73%，**+0.44 个百分点**） |
-| **拒绝状态蒸馏验证** | CPU 合成基准 · 玩具模型 · 5 个种子 | 蒸馏损失 **0.1078 → 0.0156（−85.5%）**；导出与校验 **0.549 ms/状态** |
-| **图谱检索优化** | Geo-GraphQA · Neo4j · 110 题同批对照 | 平均耗时 **8.48 → 4.76 s（−43.9%）**；P95 **15.29 → 7.07 s（−53.8%）** |
-| **异步批处理** | 117,251 条记录 · 64 条同批并发压测 | 20 路 **15.98 条/分钟**；最终 **113,094 条（96.5%）通过程序检查** |
+| PyTorch · Transformers · LLaMA-Factory · DeepSpeed · LoRA · GRPO | vLLM · CUDA / NCCL · Tensor Parallelism · Benchmarking | Python · FastAPI · Docker · Neo4j · Milvus · ChromaDB |
 
-## 02 / 研究方向
+---
 
-- **大模型后训练与医疗模型对齐**：基于 Qwen3.8-27B 比较 SFT、DPO、ORPO 在诊断任务上的表现，并完成 4×A100 / vLLM TP=4 部署联调（[BW-Med](#01bw-med--医疗模型微调训练与多卡推理部署)）。
-- **缺失模态学习与知识蒸馏**：研究输入模态不完整时的表征恢复，以教师–学生蒸馏和多缺失率对照评估情感预测能力（[PDP](#02pdp-缺失模态下的情感分析)）。
-- **多模态后训练**：探索 SFT 冷启动、GRPO 与任务 / 语义 / 格式奖励在多模态情感任务中的训练实现（[Emotion-RL](#03emotion-rl-多模态情感理解后训练)）。
-- **检索与推理系统**：实践 vLLM 服务、多路混合检索与基于图证据的问答；关注吞吐、端到端延迟和证据忠实性，区分离线、合成与服务端结果。
-
-## 03 / 项目详情
-
-[推理优化与模型训练](#31-推理优化与模型训练) · [智能体与系统](#32-智能体与系统) · [RAG](#33-rag-与混合检索) · [GraphRAG](#34-graphrag-与知识图谱问答)
-
-### 3.1 推理优化与模型训练
-
-#### 01　BW-Med · 医疗模型微调训练与多卡推理部署
-
-`LLaMA-Factory` `DeepSpeed` `vLLM` `CUDA` `NCCL` `A100` `LoRA` `SFT` `DPO` `ORPO` `ZeRO-3` `张量并行`
-
-面向高原疾病辅助诊断与多轮问诊，基于 Qwen3.8-27B 研究不同后训练策略对主要诊断识别和多病种判断的影响。
-
-- 从诊断数据构建监督样本与偏好对，分别训练 SFT、DPO 和 ORPO 版本。在问诊续训阶段，排除与验证集、测试集重合的样本，用 **108,708 条**多轮对话继续 SFT **800 步**。合并 LoRA 权重后，在 **4 × A100** 上通过 `vLLM TP=4` 部署并接入图谱问答服务。
-- 在同一批 **757 条**主要诊断测试样本上，SFT、DPO、ORPO 准确率分别为 **71.9%、74.5%、77.5%**。ORPO 较 SFT 高 **5.6 个百分点**，但在全部诊断任务上，三种方法最大差距仅 **0.3 个百分点**。
-- 在独立的重点病种测试集上，DPO 的单诊断、多诊断准确率分别为 **90.8%、89.4%**（各 445 条）。另用 116 道身份问题评估模型名称召回率，身份对齐版 DPO 在关闭、开启思考时分别为 **94%、95%**。
-- 在另一组训练任务组合实验中，按 445 例诊断测试的 F1 和身份问题召回率分别评估：多诊断＋身份版为 **0.5580 / 93.75%**，单诊断＋问答＋身份版为 **0.8382 / 72.92%**。两版诊断任务不同，不能将 F1 差异单独归因于加入问答数据。
-
-#### 02　[PDP](https://github.com/zhangqiaoer/PDP) · 缺失模态下的情感分析
-
-`PyTorch` `Self-MM` `Prompt Tuning` `知识蒸馏` `SCD` `NCD`
-
-基于 Self-MM，在 CMU-MOSI、CMU-MOSEI 和 CH-SIMS 上研究文本、音频或视觉信号缺失时，如何保留情感判断所需的信息。
-
-- 冻结完整模态教师，用可学习提示引导学生恢复缺失表征。SCD 对齐单个样本的特征，NCD 对齐样本间的相似度结构，在 **6 种缺失模式**下评估模型。
-- 在 CMU-MOSI 仅文本设置下，多种子平均 Acc-2 为 **87.17%**，较 DP 基线高 **0.44 个百分点**，加权 F1 为 **87.12%**。分别移除 SCD、NCD 后，Acc-2 降至 **83.82%、83.24%**。
-- 在 CH-SIMS 上设置 8 档缺失率，从 0 提高到 0.7 时，PDP 的 Acc-2 下降 **4.6 个百分点**，小于 MPLMM 的 **5.5** 和 TETFN 的 **10.9 个百分点**。
-
-#### 03　[Emotion-RL](https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b) · 多模态情感理解后训练
-
-`PyTorch` `Transformers` `MiniGPT-4` `LoRA` `SFT` `GRPO` `组内相对优势估计` `多目标奖励`
-
-基于 Emotion-LLaMA 接入 Qwen，在 CH-SIMS 多模态情感任务中，研究如何同时约束情感判断、回答语义与输出格式。
-
-- 将文本、音频和视觉特征组织成统一的指令输入，从 SFT 检查点出发，为同一样本采样多条回答。按任务、语义和格式打分，用组内归一化奖励估计相对优势，联合优化策略损失与监督损失。
-- 为 CH-SIMS 提供标准 GRPO、带参考模型的 GRPO 和 SDPO **3 套训练入口**。将轨迹奖励与策略目标函数分开测试，便于独立核对候选评分和参数更新逻辑。
-
-### 3.2 智能体与系统
-
-#### 04　[MedicalQuality](https://github.com/zhangqiaoer/MedicalQuality) · 病历质控智能体的证据核验模块
-
-`FastAPI` `Pydantic` `Gradio` `规则校验` `分批推理` `原文证据定位` `药名候选召回`
-
-病历中的诊断、手术和用药依据分散在多份文书中。质控模块需要让每条判断都能追溯到原文，并区分证据冲突与证据不足。
-
-- 对接 **15 类**病历区块，先在本地去标识，用 **20 项**规则检查时间顺序和字段矛盾，再按临床对象分批调用模型。后端比对引文与原文字段，将结果归为支持、冲突、证据不足或无法评价。
-- 在 10 例病历的 **105 条用药记录**上，精确匹配与字符检索覆盖 64 条。补充 20 个药名映射后，同批记录中有候选的增至 95 条，离线候选覆盖率 **61.0% → 90.5%**。
-
-#### 05　病历数据治理 · 大模型异步批处理
-
-`Python` `Pandas` `去标识化` `提示词约束` `滚动并发` `超时隔离` `断点续跑`
-
-为构建医疗模型训练语料，需要批量移除病历中的身份信息，同时保留检验数值、阴性记录和用药剂量，并控制长请求对整批任务的影响。
-
-- 用提示词限定 BW-Med 可删除和必须保留的字段。异步调度器在请求完成后补入新任务，对超时记录单独退避重试，按已完成记录恢复进度。
-- 同批 **64 条**压测中，20 路与 25 路吞吐分别为 **15.98、16.26 条/分钟**。25 路仅多处理约 **1.8%**，且出现超时，因此全量处理采用 20 路。
-- 在 8 份表的 **117,251 条记录**中，**113,094 条**通过程序检查，程序检查通过率为 **96.5%**。
-
-### 3.3 RAG 与混合检索
-
-#### 06　[Text-to-ICD](https://github.com/zhangqiaoer/Text-to-ICD) · 临床编码检索与受限选码
-
-`SQLite` `Milvus` `精确匹配` `BM25` `向量检索` `RRF` `候选重排` `受限选码`
-
-临床描述中的部位、侧别和检查状态可能散落在相邻语句中。系统需要结合上下文定位标准编码，并给出对应的医保映射和原文依据。
-
-- 标准名或编码唯一命中时直接查库。复杂描述同时检索全文、独立片段和相邻上下文，融合 BM25 与向量检索排名，再对候选重排。
-- 模型只能选择候选编号，后端按记录 ID 查询临床码与医保映射。证据不足或映射冲突时转人工复核，避免模型自行生成编码。
-- 编码库覆盖 **49,389 条**记录，其中疾病 35,725 条、手术及操作 13,664 条。仓库记录的单条标准名直通示例未调用大模型，后端耗时 **2.72 ms**。
-
-#### 07　智能办公文档系统 · 多格式文档问答与写作辅助
-
-`LangChain` `ChromaDB` `DashScope` `FastAPI` `三级分块` `BM25` `向量检索` `HyDE` `候选重排`
-
-办公文档中的专有名词需要精确匹配，而用户提问常与原文措辞不同。系统为文档问答和辅助写作提供共用的原文检索服务。
-
-- 解析多格式文档，按三级结构切分长文，将片段向量写入 ChromaDB。用 BM25 匹配术语，结合向量检索召回语义相似的原文。
-- 用 HyDE 生成假设性回答来扩展查询，仅将重排后的原文交给生成模型。问答与写作共用同一索引，通过 FastAPI 和 SSE 流式返回结果，避免将假设性回答当作事实依据。
-
-### 3.4 GraphRAG 与知识图谱问答
-
-#### 08　Geo-GraphQA · 地灾知识图谱问答与检索优化
-
-`Neo4j` `ChromaDB` `Dify` `Text-to-Cypher` `实体链接` `受控多跳检索` `BGE-M3` `Cross-Encoder 重排`
-
-地灾问答需要沿图谱关系追溯事实。初版 [Text-to-Cypher](https://github.com/zhangqiaoer/Text-to-cypher) 在复杂问法下容易选错节点标签或写反关系方向，生成和纠错也会拉长响应时间。
-
-- 在 [Semantic Graph Query](https://github.com/zhangqiaoer/semantic-graph-query) 中，让模型只抽取实体、关系和关键词。服务端融合向量、字符关键词和精确名称匹配，链接真实节点后执行固定的只读参数化查询。
-- 第一跳未命中目标关系时，最多选 **5 个中间实体**再展开一次。将图事实整理为带节点和关系的记录，经语义粗排、Cross-Encoder 精排后交给 Dify，保留路径供核对直接与间接关系。
-- 在同批 **110 道地灾问答题**上，端到端平均耗时 **8.48 → 4.76 秒（−43.9%）**，P95 **15.29 → 7.07 秒（−53.8%）**，超过 10 秒的请求 **34 → 0 条**。新版仍有将间接关系表述为直接关系的情况。
-
-## 04 / 经历与荣誉
-
-- **北京大学武汉人工智能研究院 · 大模型算法实习生**（2026.07–2026.12）：参与 BW-Med 的 SFT/LoRA、DPO/ORPO 对照与数据配比实验，完成权重合并、`vLLM` 多卡张量并行联调和 NCCL/CUDA 排障；在批处理项目中用同批压测确定并发档位，避免为约 1.8% 的吞吐提升承担额外超时。
-- **华中师范大学 · 计算机科学与技术硕士**（2025.09–2028.06，保研）：论文 *Prompt the Missing: Distilled Prompt Tuning for Incomplete Multimodal Sentiment Analysis*，ESWA 在投。
-- **湖北大学 · 信息安全学士**（2021.09–2025.06）：专业排名 **2/100**。
-- **第二十三届中国研究生数学建模竞赛（华为杯）国家二等奖**；蓝桥杯软件赛省部级二等奖；湖北省大学生数学竞赛省部级三等奖。
-
-## 05 / 技术栈
-
-| 方向 | 工具与框架 | 方法与算法 |
-| :--- | :--- | :--- |
-| 后训练与蒸馏 | `PyTorch` `Transformers` `LLaMA-Factory` `DeepSpeed` | `SFT` `LoRA` `DPO` `ORPO` `GRPO` `SCD / NCD` |
-| 推理与评测 | `vLLM` `CUDA` `NCCL` | 张量并行、异步批处理、对照评测 |
-| 检索与服务 | `Neo4j` `Milvus` `ChromaDB` `FastAPI` `Docker` | `BM25` `RRF` `HyDE` 语义重排、多跳检索 |
-
-[查看全部仓库](https://github.com/zhangqiaoer?tab=repositories) · [邮件联系](mailto:zhangqiao5e5e@gmail.com)
+<p align="center"><a href="https://github.com/zhangqiaoer?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Get in touch</a></p>
