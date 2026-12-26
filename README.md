@@ -1,76 +1,139 @@
-<img src="./assets/hero.svg" width="100%" alt="Yuan Zhang — AI Research and Engineering, animated latent space" />
+<img src="./assets/hero-clear.svg" width="100%" alt="Yuan Zhang — AI research and engineering | animated representation flow" />
 
 <p align="center"><strong>张媛 · Yuan Zhang</strong> &nbsp;·&nbsp; M.S. @ CCNU &nbsp;·&nbsp; Algorithm Intern @ PKU-WIAI (2026)</p>
-<p align="center"><a href="#研究方向">研究方向</a> &nbsp;·&nbsp; <a href="#核心研究与系统实践">核心项目</a> &nbsp;·&nbsp; <a href="#工程实践">工程实践</a> &nbsp;·&nbsp; <a href="#教育经历与荣誉">教育经历</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a></p>
-
-致力于连接 **模型学习与高效 AI 系统**，从知识蒸馏、策略优化到分布式推理与面向真实业务的智能系统构建。
+<p align="center"><a href="#研究方向">研究方向</a> &nbsp;·&nbsp; <a href="#模型研究与高效推理">科研项目</a> &nbsp;·&nbsp; <a href="#ai-系统与工程实践">工程项目</a> &nbsp;·&nbsp; <a href="#教育经历与荣誉">教育经历</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a></p>
 
 ## 研究方向
 
-- **Knowledge Distillation & Representation Learning** — 教师—学生知识迁移、状态提取、中间表征对齐与蒸馏目标设计。
-- **LLM Post-Training & Policy Optimization** — 监督冷启动、在线候选采样、奖励建模、策略优化与自蒸馏。
-- **Efficient Inference & AI Systems** — 分布式模型服务、Tensor Parallelism、KV Cache 管理、连续批处理与推理性能分析。
+- **知识蒸馏与表征学习（Knowledge Distillation）**：教师—学生知识迁移、中间状态提取、表征对齐与蒸馏目标设计。
+- **大模型后训练（LLM Post-Training）**：监督微调、在线候选采样、奖励建模、策略优化及自蒸馏。
+- **高效推理（Efficient Inference）**：分布式模型服务、张量并行、KV Cache 管理及推理性能分析。
 
-> **Current Research Focus · [AIHT 2027 / 课题 1.2](https://yinchao-ms-aiht2027.ms.show/1.2.html)** — Speculative Decoding & On-Policy Distillation：面向提议 token 的教师验证、拒绝状态提取与对齐、在线蒸馏数据构建及推理接受率优化。
+> **Current Focus · [AIHT 2027 课题 1.2](https://yinchao-ms-aiht2027.ms.show/1.2.html)** — Speculative Decoding & On-Policy Distillation：围绕草稿模型的教师验证反馈、拒绝状态提取与在线蒸馏，探索模型学习与推理效率的协同优化。
 
-## 核心研究与系统实践
+## 模型研究与高效推理
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zhangqiaoer/PDP"><img src="./assets/card-pdp.svg" width="100%" alt="PDP: 87.17% Acc-2, 87.12% F1 on CMU-MOSI text-only input" /></a>
-<h3><a href="https://github.com/zhangqiaoer/PDP">PDP</a> · Knowledge Distillation</h3>
-<p>构建提示引导的缺失状态恢复与多层次教师—学生蒸馏框架，通过样本级语义一致性与邻域结构对齐实现有效知识迁移；围绕拒绝状态设计结构化建模、状态校验与蒸馏目标的独立机制验证。</p>
-<p>CMU-MOSI 多种子评估：<strong>87.17% Acc-2 / 87.12% F1</strong>（仅文本输入）。</p>
-<p><code>Teacher–Student</code> <code>Representation Alignment</code> <code>PyTorch</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="./assets/card-bwmed.svg" width="100%" alt="BW-Med: 27B model, four A100 80GB GPUs, tensor parallelism 4, aggregate 320GB GPU capacity" />
-<h3>BW-Med · Distributed LLM Serving</h3>
-<p>打通 27B 模型领域后训练、权重合并与 TP=4 的 vLLM 推理服务，利用 KV Cache、Continuous Batching 与 Prefill/Decode 调度机制，并将 TTFT、TPOT 与吞吐量纳入性能分析维度。</p>
-<p><strong>71.9% → 77.5%</strong> 主诊断准确率（SFT vs ORPO，同批 757 条测试样本）。</p>
-<p><code>LoRA</code> <code>DPO / ORPO</code> <code>vLLM</code> <code>TP=4</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b"><img src="./assets/card-emotion.svg" width="100%" alt="Emotion-RL: Three policy training routes, GRPO, Ref-GRPO, SDPO" /></a>
-<h3><a href="https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b">Emotion-RL</a> · Policy Optimization</h3>
-<p>构建多模态 LLM 后训练闭环，贯通 SFT 冷启动、在线候选生成、多维奖励反馈与策略更新；集成 GRPO、参考策略约束及自蒸馏训练路线，支持独立候选评分与策略目标验证。</p>
-<p><code>SFT</code> <code>GRPO</code> <code>SDPO</code> <code>Transformers</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/zhangqiaoer/semantic-graph-query"><img src="./assets/card-graph.svg" width="100%" alt="Geo-GraphQA benchmark: -43.9% mean latency from 8.48s to 4.76s over 110 queries; P95 7.07s" /></a>
-<h3><a href="https://github.com/zhangqiaoer/semantic-graph-query">Geo-GraphQA</a> · System Optimization</h3>
-<p>重构知识图谱问答链路，将自由生成查询演进为实体锚定、参数化查询、受控多跳扩展与证据重排；结合阶段级 Profiling 优化检索与推理路径，在同批 110 题中平均响应耗时降低 <strong>43.9%</strong>。</p>
-<p><code>GraphRAG</code> <code>Reranking</code> <code>Neo4j</code> <code>Profiling</code> · <a href="https://github.com/zhangqiaoer/Text-to-cypher">Text-to-Cypher</a></p>
-</td>
-</tr>
-</table>
+### [PDP](https://github.com/zhangqiaoer/PDP) · 缺失模态稳健学习与知识蒸馏
 
-## 工程实践
+**研究目标：** 解决文本、音频或视觉信息缺失时多模态情感分析模型的表征退化问题，使不完整输入下的学生模型有效迁移完整模态教师的知识。
 
-<img src="./assets/engineering.svg" width="100%" alt="Clinical coding: national and Hubei editions; clinical data processing: 117,251 records, 96.5% passed automated checks" />
+**实验设置：** 基于 Self-MM 多模态架构，MOSI / MOSEI 采用 RoBERTa-Large 与 Data2Vec-Audio 编码器，CH-SIMS 采用中文 RoBERTa 与 HuBERT；在 CMU-MOSI、CMU-MOSEI、CH-SIMS 上评估六种模态缺失组合及 0–0.7 的随机缺失率。
 
-| 项目 | 核心技术与成果 |
-| :--- | :--- |
-| **[Text-to-ICD](https://github.com/zhangqiaoer/Text-to-ICD)** | 多版本临床编码智能推荐系统，覆盖国家版和湖北省版 ICD-10 / ICD-9-CM-3，融合规则匹配、稀疏与稠密检索、重排、受限 LLM 选码、医保映射与证据核验，面向不同标准版本扩展。 |
-| **[MedicalQuality](https://github.com/zhangqiaoer/MedicalQuality)** | 临床证据链质控引擎，覆盖 15 类病历区块，将结构化信息提取、分批并行模型评估、原文证据定位与确定性校验串联，支持可追溯的合理性分析。 |
-| **Clinical Data Pipeline** | 异步并发的大规模医学数据治理链路，集成断点续跑、质量门控与结构化归档，处理 117,251 条病历，113,094 条通过程序检查。 |
-| **Document Intelligence** | 多级文档解析、混合检索、HyDE、流式生成与写作辅助，打通文档理解、知识检索及生成工作流。 |
+<img src="./assets/pdp-method.svg" width="100%" alt="Complete-modality frozen teacher and prompted incomplete-modality trainable student, connected by SCD and NCD representation distillation" />
+
+- **提示引导恢复：** 以可学习模态提示和可见信息为条件，通过特征反演生成缺失模态表征，替代简单填充。
+- **多层次蒸馏：** 样本级对比蒸馏（SCD）约束教师与学生表征，邻域/相似度一致性蒸馏（NCD）保持样本间几何结构。
+- **状态蒸馏扩展：** 将部分可观测状态的结构定义、位置校验、序列化与蒸馏目标解耦，并开展拒绝状态机制级验证。
+
+**方法标签：** `Prompt Tuning` `Teacher–Student Distillation` `Representation Alignment`  
+**技术栈：** `Python` `PyTorch` `Transformers` `CUDA`
+
+**实验结果：**
+- 仅文本输入、多种子均值：MOSI / MOSEI / CH-SIMS 的 Acc-2 分别达到 **87.17% / 84.89% / 80.53%**；MOSI F1 为 **87.12%**。
+- 随机缺失率 0–0.7（8 档平均）：三数据集 Acc-2 分别为 **80.9% / 80.8% / 78.4%**；CH-SIMS 在缺失率 0→0.7 时 Acc-2 仅下降 **4.6 个百分点**（TETFN 为 10.9）。
+
+### [Emotion-RL](https://github.com/zhangqiaoer/Emotion-LLaMA-mainqwen1.5b) · 多模态 LLM 后训练与策略优化
+
+**研究目标：** 解决模态缺失导致的情感理解不足及生成描述与下游预测不一致问题，使模型能够生成可解释的跨模态语义证据，并通过奖励学习优化情感预测。
+
+**实验设置：** 基于 Emotion-LLaMA / MiniGPT-v2 架构与 Qwen2.5-1.5B-Instruct，采用 LoRA 进行参数高效微调；以 CMU-MOSI、CMU-MOSEI 为主要实验语料，支持 CH-SIMS 中文任务适配。
+
+<img src="./assets/policy-method.svg" width="100%" alt="SFT cold start, group rollout, task and semantic reward feedback, and GRPO or SDPO policy update" />
+
+- **多模态感知建模：** 将音频和视觉特征映射至语言模型空间，通过缺失模态语义想象与结构化情感预测构建可解释推理任务。
+- **奖励设计：** 融合情感任务效用、语义一致性与结构化输出约束，通过组内相对优势优化采样策略。
+- **后训练算法：** 实现标准 Clip-GRPO、冻结参考策略 GRPO、反馈条件化自蒸馏（SDPO）等独立训练路线，支持候选样本、token 级概率与蒸馏目标分析。
+
+**方法标签：** `SFT` `LoRA` `GRPO` `SDPO` `Reward Shaping`  
+**技术栈：** `Python` `PyTorch` `Transformers` `PEFT` `CUDA`
+
+**实验结果：** 在 Qwen2.5-1.5B-Instruct、CMU-MOSEI 验证集缺音频设置的阶段性对照中，Semantic SFT → Semantic GRPO 的 Corr 从 **0.6847 提升至 0.7104**，MAE 从 **0.6586 降至 0.5533**。
+
+### BW-Med · 27B 医疗大模型后训练与分布式推理
+
+**项目目标：** 面向高原疾病临床诊断任务，提升领域模型的诊断能力，并构建从训练、权重导出到大规模推理服务的一体化工程链路。
+
+**实验与部署设置：** Qwen3.8-27B 基座，高原疾病领域诊断指令数据；4 × NVIDIA A100 80GB，TP=4，GPU 总显存容量 320GB。
+
+- **领域对齐：** 基于 SFT、LoRA 与 DPO / ORPO 偏好优化组织多版本模型训练与对照评测。
+- **分布式推理：** 使用 vLLM 张量并行、KV Cache 管理及连续批处理机制部署模型，围绕 Prefill / Decode 调度、TTFT、TPOT 与吞吐量组织性能分析。
+- **工程闭环：** 串联训练配置、权重合并、推理服务、统一评测与模型版本管理。
+
+**方法标签：** `SFT` `LoRA` `DPO` `ORPO` `Tensor Parallelism` `Continuous Batching`  
+**技术栈：** `LLaMA-Factory` `DeepSpeed` `vLLM` `PyTorch` `CUDA / NCCL`
+
+**实验结果：** 同批 757 条高原疾病诊断测试样本中，SFT → ORPO 的主诊断准确率由 **71.9% 提升至 77.5%**（+5.6 个百分点）；完成 27B 模型的 4 卡分布式推理部署。
+
+## AI 系统与工程实践
+
+### [Geo-GraphQA](https://github.com/zhangqiaoer/semantic-graph-query) · 地质灾害知识图谱问答
+
+**业务场景：** 地质灾害领域的专业知识检索和多跳关系问答，解决自然语言生成 Cypher 时实体选取不稳定、查询路径冗余及响应耗时较高的问题。
+
+- **实体与关系检索：** 实体锚定、关系邻居语义检索与证据重排，提高检索针对性。
+- **查询架构优化：** 从自由生成 Cypher 演进为参数化只读查询与受控二跳扩展，减少无效查询及冗余上下文。
+- **性能分析：** 基于阶段级 Profiling 定位链路瓶颈，优化检索与生成过程。
+
+**方法标签：** `GraphRAG` `Entity Linking` `Multi-hop Retrieval` `Reranking`  
+**技术栈：** `Python` `Neo4j` `ChromaDB` `FastAPI`
+
+**系统结果：** 同批 110 道地质灾害测试问题，平均端到端响应耗时从 **8.48 s 降至 4.76 s（−43.9%）**，P95 为 **7.07 s**。[早期 Text-to-Cypher 实现](https://github.com/zhangqiaoer/Text-to-cypher)
+
+### [Text-to-ICD](https://github.com/zhangqiaoer/Text-to-ICD) · 多版本临床智能编码
+
+**业务场景：** 面向医院病案编码与医保标准映射，将非标准诊断名称、手术名称和自然语言描述转换为规范临床编码及可追溯的医保映射结果。
+
+<img src="./assets/icd-method.svg" width="100%" alt="Clinical text, rule and hybrid retrieval, candidate-constrained LLM selection, and code and evidence output" />
+
+- **版本化编码体系：** 统一组织疾病（ICD-10）与手术（ICD-9-CM-3）编码，支持国家版和湖北省版，并面向更多版本扩展。
+- **混合召回与约束选码：** 精确匹配优先，结合 BM25、向量召回、RRF 融合与重排，在候选集合内完成 LLM 选码。
+- **可追溯输出：** 关联临床编码、医保映射和原文证据，执行候选一致性及映射冲突校验。
+
+**方法标签：** `Hybrid Retrieval` `RRF` `Reranking` `Constrained Selection`  
+**技术栈：** `Python` `FastAPI` `Milvus` `SQLite` `Gradio` `pytest`
+
+**系统成果：** 覆盖 **国家版、湖北省版两套编码版本**及疾病、手术两类编码标准；公开仓库包含 **208 项自动化回归用例**。
+
+### [MedicalQuality](https://github.com/zhangqiaoer/MedicalQuality) · 临床病历证据链质控
+
+**业务场景：** 对诊断、手术及药品相关医学合理性进行质控，识别病历证据缺乏支持、跨文书信息冲突及规则不一致的情况。
+
+- **证据链建模：** 将结构化文书中的诊疗信息组织为可追溯证据，支持基于原文和字段路径的判断说明。
+- **混合质控引擎：** 将确定性一致性校验与 LLM 医学合理性评估结合，输出结构化质控结果与证据依据。
+
+**方法标签：** `Evidence Grounding` `Rule-based Validation` `Structured Extraction`  
+**技术栈：** `Python` `FastAPI` `Pydantic` `pytest` `LLM API`
+
+**系统成果：** 覆盖 **15 类病历区块**的结构化解析与一致性检查，面向诊断、手术和药品三类质控对象组织证据分析。
+
+### Clinical Data Pipeline · 大规模医学数据治理
+
+**业务场景：** 面向临床病历语料的训练数据建设，解决多来源异构数据清洗、长文本处理以及大规模模型调用的稳定性问题。
+
+- **并发数据处理：** 异步批处理、结构化提取、数据质量规则与自动化异常恢复。
+- **质量控制：** 统一字段规范、程序化质量门控和可追溯归档，支持断点续跑与批次级统计。
+
+**方法标签：** `Data Cleaning` `Quality Gating` `Batch Processing`  
+**技术栈：** `Python` `Async IO` `JSON` `LLM API`
+
+**处理成果：** 8 份临床病历表共 **117,251 条**，程序质量检查通过 **113,094 条（96.5%）**。
+
+### 其他工程实践
+
+- **Document Intelligence：** 面向文档知识检索与写作辅助，集成多级解析、混合检索、HyDE、流式生成与生成工作流。
 
 ## 教育经历与荣誉
 
-- **华中师范大学 · 计算机科学与技术硕士**（2025.09–2028.06）
-- **北京大学武汉人工智能研究院 · 大模型算法实习生**（2026.07–2026.12）
-- **湖北大学 · 信息安全学士**（2021.09–2025.06），专业排名 2/100
-- **华为杯中国研究生数学建模竞赛国家二等奖** · 蓝桥杯软件赛省二等奖 · 湖北省大学生数学竞赛省三等奖
+- **华中师范大学** · 计算机科学与技术硕士（2025.09–2028.06）
+- **北京大学武汉人工智能研究院** · 大模型算法实习生（2026.07–2026.12）
+- **湖北大学** · 信息安全学士（2021.09–2025.06），专业排名 2/100
+- 华为杯中国研究生数学建模竞赛 **国家二等奖** · 蓝桥杯软件赛省二等奖 · 湖北省大学生数学竞赛省三等奖
 
 ## 技术栈
 
-| Model Learning | Inference & Systems | Retrieval & Engineering |
+| 模型训练与微调 | 推理部署与并行 | 检索与后端工程 |
 | :--- | :--- | :--- |
-| PyTorch · Transformers · LLaMA-Factory · DeepSpeed · LoRA · GRPO | vLLM · CUDA / NCCL · Tensor Parallelism · KV Cache · Benchmarking | Python · FastAPI · Docker · Neo4j · Milvus · ChromaDB |
+| PyTorch · Transformers · PEFT · LLaMA-Factory · DeepSpeed | vLLM · CUDA · NCCL · Docker | Python · FastAPI · Pydantic · Neo4j · Milvus · ChromaDB · SQLite · pytest |
 
 ---
 <p align="center"><a href="https://github.com/zhangqiaoer?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Get in touch</a></p>
