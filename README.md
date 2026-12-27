@@ -1,5 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/hero-lifecycle.svg" width="100%" alt="Yuan Zhang — From research to real-world AI" /></p>
 
+<h2 align="center">End-to-End AI Research &amp; Engineering</h2>
 <p align="center"><strong>张媛 · Yuan Zhang</strong> &nbsp;·&nbsp; M.S. @ CCNU &nbsp;·&nbsp; Algorithm Intern @ PKU-WIAI (2026)</p>
 <p align="center"><a href="#模型研究">Research</a> &nbsp;·&nbsp; <a href="#模型训练与推理部署">Training &amp; Serving</a> &nbsp;·&nbsp; <a href="#agent-与-ai-应用工程">Agents &amp; Applications</a> &nbsp;·&nbsp; <a href="#数据治理与训练数据建设">Data</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a></p>
 
