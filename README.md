@@ -26,7 +26,14 @@
 
 **实验设置：** 基于 Self-MM 多模态架构，MOSI / MOSEI 采用 RoBERTa-Large 与 Data2Vec-Audio 编码器，CH-SIMS 采用中文 RoBERTa 与 HuBERT；在 CMU-MOSI、CMU-MOSEI、CH-SIMS 上评估六种模态缺失组合及 0–0.7 的随机缺失率。
 
+<details>
+<summary>查看多层次蒸馏机制图</summary>
+
 <img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/pdp-method.svg" width="100%" alt="Complete-modality frozen teacher and prompted incomplete-modality trainable student, connected by SCD and NCD representation distillation" />
+
+[查看 SVG 源文件](https://github.com/zhangqiaoer/zhangqiaoer/blob/main/assets/pdp-method.svg)
+
+</details>
 
 - **提示引导恢复：** 以可学习模态提示和可见信息为条件，通过特征反演生成缺失模态表征，替代简单填充。
 - **多层次蒸馏：** 样本级对比蒸馏（SCD）约束教师与学生表征，邻域/相似度一致性蒸馏（NCD）保持样本间几何结构。
@@ -79,7 +86,7 @@
 
 - **实体与关系检索：** 实体锚定、关系邻居语义检索与证据重排，提高检索针对性。
 - **查询架构优化：** 从自由生成 Cypher 演进为参数化只读查询与受控二跳扩展，减少无效查询及冗余上下文。
-- **工作流编排：** 使用 Dify 搭建 GraphRAG 数据流，将知识检索、模型调用和答案生成组织为业务问答工作流。
+- **工作流编排：** 使用 Dify 串联 HTTP 图检索、`supported` 条件分支、结构化 `records` 注入与回答模型，构建有证据约束的问答链路。[Dify 工作流与 API 接入](https://github.com/zhangqiaoer/semantic-graph-query/blob/main/DIFY_WORKFLOW.md)
 - **性能分析：** 基于阶段级 Profiling 定位链路瓶颈，优化检索与生成过程。
 
 **方法标签：** `GraphRAG` `Entity Linking` `Multi-hop Retrieval` `Reranking` `Workflow Orchestration`  
@@ -91,7 +98,14 @@
 
 **业务场景：** 面向医院病案编码与医保标准映射，将非标准诊断名称、手术名称和自然语言描述转换为规范临床编码及可追溯的医保映射结果。
 
+<details>
+<summary>查看混合检索与约束选码链路</summary>
+
 <img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/icd-method.svg" width="100%" alt="Clinical text, rule and hybrid retrieval, candidate-constrained LLM selection, and code and evidence output" />
+
+[查看 SVG 源文件](https://github.com/zhangqiaoer/zhangqiaoer/blob/main/assets/icd-method.svg)
+
+</details>
 
 - **版本化编码体系：** 统一组织疾病（ICD-10）与手术（ICD-9-CM-3）编码，支持国家版和湖北省版，并面向更多版本扩展。
 - **混合召回与约束选码：** 精确匹配优先，结合 BM25、向量召回、RRF 融合与重排，在候选集合内完成 LLM 选码。
