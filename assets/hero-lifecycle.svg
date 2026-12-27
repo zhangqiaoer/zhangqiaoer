@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc">
+<title id="title">Yuan Zhang — From research to real-world AI</title>
+<desc id="desc">A clean blue and mint technical illustration connects data, model layers, inference and intelligent applications with a flowing signal.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#ffffff"/><stop offset="1" stop-color="#eef8ff"/></linearGradient>
+  <linearGradient id="signal" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#24bda9"/></linearGradient>
+  <linearGradient id="tile" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f5fbff"/><stop offset="1" stop-color="#dceeff"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#9fcbe7" opacity=".45"/></pattern>
+  <clipPath id="clip"><rect width="1198" height="332" x="1" y="1" rx="22"/></clipPath>
+  <style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif} .mono{font-family:ui-monospace,'SFMono-Regular',Consolas,monospace} @media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="334" fill="url(#bg)"/>
+  <rect x="647" y="19" width="537" height="296" rx="25" fill="url(#grid)" opacity=".64"/>
+  <path d="M650 40 H1139 Q1164 40 1164 65 V100 M1164 235 V269 Q1164 295 1139 295 H650" fill="none" stroke="#d4e6f5" stroke-width="1.3"/>
+  <!-- Personal identity and editorial typography -->
+  <rect x="55" y="50" width="31" height="4" rx="2" fill="#299bd7"/>
+  <text x="99" y="58" class="mono" font-weight="600" font-size="18" letter-spacing="3" fill="#3f789c">YUAN ZHANG</text>
+  <text x="52" y="134" font-size="57" font-weight="700" letter-spacing="-2.5" fill="#182d43">From research</text>
+  <text x="52" y="198" font-size="57" font-weight="700" letter-spacing="-2.5" fill="#2388c9">to real-world AI.</text>
+  <text x="56" y="247" font-size="22" font-weight="500" fill="#43657f">Model research · Post-training · Serving · Agents</text>
+  <path d="M56 280 H603" stroke="#dbeaf5" stroke-width="1.5"/>
+  <circle cx="60" cy="298" r="4" fill="#29b7a6"/>
+  <text x="74" y="303" class="mono" font-size="14.5" letter-spacing=".8" fill="#69869c">AI R&amp;D / SYSTEMS ENGINEERING</text>
+  <!-- A connected visual metaphor: scattered observations, layered model, distributed systems -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M683 196 C731 196 739 157 791 157 S840 195 878 195 S923 125 976 125 S1022 160 1059 160 S1115 103 1152 103" stroke="#b9ddf5" stroke-width="2.2"/>
+    <path d="M683 229 C729 229 737 189 791 189 S835 229 878 229 S925 159 976 159 S1022 191 1059 191 S1115 139 1152 139" stroke="#d9e9f6" stroke-width="1.3"/>
+    <path d="M683 163 C731 163 739 125 791 125 S840 163 878 163 S923 92 976 92 S1022 127 1059 127 S1115 70 1152 70" stroke="#d9e9f6" stroke-width="1.3"/>
+    <!-- Research: sparse observations and relationships -->
+    <path d="M703 145 747 112 791 157 738 210 703 145 M747 112 738 210 M703 145 791 157" stroke="#a8d3f2" stroke-width="1.6"/>
+    <circle cx="703" cy="145" r="7" fill="#ffffff" stroke="#68a8dc" stroke-width="2"/>
+    <circle cx="747" cy="112" r="5.5" fill="#dceeff" stroke="#6aaee0" stroke-width="2"/>
+    <circle cx="738" cy="210" r="5.5" fill="#ffffff" stroke="#68a8dc" stroke-width="2"/>
+    <circle cx="791" cy="157" r="9" fill="#ffffff" stroke="#2b9cd8" stroke-width="2.4"/>
+    <circle cx="791" cy="157" r="3.2" fill="#2b9cd8"/>
+    <!-- Training and serving: a single three-layer isometric model -->
+    <path d="M818 185 884 152 952 185 884 218Z" fill="#d4e9fd" stroke="#99c7ea" stroke-width="1.6"/>
+    <path d="M818 185 884 218 952 185 V198 L884 231 818 198Z" fill="#eaf5ff" stroke="#99c7ea" stroke-width="1.6"/>
+    <path d="M818 160 884 127 952 160 884 193Z" fill="#dceeff" stroke="#6aafe0" stroke-width="1.7"/>
+    <path d="M818 160 884 193 952 160 V173 L884 206 818 173Z" fill="#edf8ff" stroke="#6aafe0" stroke-width="1.7"/>
+    <path d="M818 135 884 102 952 135 884 168Z" fill="url(#tile)" stroke="#318fcf" stroke-width="2.1"/>
+    <path d="M818 135 884 168 952 135 V148 L884 181 818 148Z" fill="#dbedfb" stroke="#318fcf" stroke-width="2.1"/>
+    <path d="M849 135 884 118 918 135 884 152Z" stroke="#76b5e1" stroke-width="1.4" fill="#f5fbff"/>
+    <path d="M866 127 901 144 M901 127 866 144" stroke="#a9d3ef" stroke-width="1.4"/>
+    <circle cx="884" cy="135" r="5" fill="#39b9ab" stroke="#fff" stroke-width="1.4"/>
+    <!-- Applications: branching agent / tool graph -->
+    <path d="M952 135 H986 Q1008 135 1008 157 V189 H1058 M1008 157 V96 H1065 M1008 157 H1098 M1098 157 V232 H1134" stroke="#5cbac3" stroke-width="1.9"/>
+    <rect x="994" y="143" width="28" height="28" rx="7" fill="#e8faf7" stroke="#30b8ae" stroke-width="2"/>
+    <circle cx="1008" cy="157" r="4.7" fill="#30b8ae"/>
+    <rect x="1054" y="78" width="52" height="36" rx="9" fill="white" stroke="#8bcbd0" stroke-width="1.7"/>
+    <path d="M1066 91 H1093 M1066 100 H1085" stroke="#6db2c1" stroke-width="1.8"/>
+    <rect x="1084" y="139" width="52" height="36" rx="9" fill="white" stroke="#5abdc2" stroke-width="1.7"/>
+    <path d="M1096 153 L1102 157 1096 161 M1108 162 H1123" stroke="#279f9c" stroke-width="1.8"/>
+    <rect x="1044" y="172" width="52" height="36" rx="9" fill="white" stroke="#8bcbd0" stroke-width="1.7"/>
+    <path d="M1057 197 L1064 188 1072 193 1083 181" stroke="#62bcb6" stroke-width="1.8"/>
+    <circle cx="1134" cy="232" r="7" fill="#e8faf7" stroke="#29b7a6" stroke-width="2"/>
+    <path d="M683 196 C731 196 739 157 791 157" stroke="url(#signal)" stroke-width="2.4" opacity=".8"/>
+    <circle class="moving" r="4.5" fill="#0d91d6" stroke="#fff" stroke-width="1.4"><animateMotion dur="5.2s" repeatCount="indefinite" path="M683 196 C731 196 739 157 791 157"/></circle>
+    <circle class="moving" r="4.4" fill="#22b9a8" stroke="#fff" stroke-width="1.5"><animateMotion dur="4.2s" begin=".7s" repeatCount="indefinite" path="M952 135 H986 Q1008 135 1008 157 H1098"/></circle>
+    <circle class="moving" r="4" fill="#22b9a8" stroke="#fff" stroke-width="1.4"><animateMotion dur="5.5s" begin="1.3s" repeatCount="indefinite" path="M1008 157 V96 H1065"/></circle>
+  </g>
+  <text x="703" y="270" class="mono" font-size="12.5" letter-spacing="1.1" fill="#6a8ca4">OBSERVE</text>
+  <text x="852" y="270" class="mono" font-size="12.5" letter-spacing="1.1" fill="#6a8ca4">LEARN</text>
+  <text x="1047" y="270" class="mono" font-size="12.5" letter-spacing="1.1" fill="#6a8ca4">BUILD</text>
+  <path d="M778 266 H831 M917 266 H1027" stroke="#bad7e8" stroke-width="1.3" stroke-dasharray="3 5"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="332.5" rx="22" fill="none" stroke="#dbeaf5" stroke-width="1.5"/>
+</svg>
