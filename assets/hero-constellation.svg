@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="title desc">
+<title id="title">Yuan Zhang — Perceive. Learn. Build.</title><desc id="desc">A three-colour constellation of multimodal signals, a pulsing representation core, and a network of connected intelligence. An original animated personal identity for multimodal AI, model training, serving and agent engineering.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDF6FF"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#C6E6FF" stop-opacity=".85"/><stop offset=".65" stop-color="#D9E7FF" stop-opacity=".42"/><stop offset="1" stop-color="#E9F5FF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#61B8E8"/><stop offset="1" stop-color="#3475C8"/></linearGradient>
+ <linearGradient id="violet" x2="1" y2="0"><stop stop-color="#B6B4F3"/><stop offset="1" stop-color="#7775D6"/></linearGradient>
+ <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#9BE4D4"/><stop offset="1" stop-color="#37A6AC"/></linearGradient>
+ <linearGradient id="core" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9EDFC"/></linearGradient>
+ <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#94B9DC" opacity=".25"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="1198" height="354" rx="24"/></clipPath>
+</defs>
+<style>
+ .bg{fill:url(#paper)} .outline{stroke:#D9E7F3} .ink{fill:#183553} .muted{fill:#526D86} .accent{fill:#376FB2} .fine{stroke:#AAC6E0} .core{fill:url(#core);stroke:#91BDDD} .orbit{stroke:#A8C9E6} .node{fill:#fff;stroke:#7BA6D5} .bottom{stroke:#CFE0EF} .hair{fill:none;stroke-linecap:round;stroke-linejoin:round} .motion{display:inline}
+ @media(prefers-color-scheme:dark){.bg{fill:#102033}.outline{stroke:#304966}.ink{fill:#E6F3FF}.muted{fill:#A8C0D7}.accent{fill:#9EC8F7}.fine{stroke:#476988}.core{fill:#1C3853;stroke:#86B9DD}.orbit{stroke:#466C8C}.node{fill:#163550;stroke:#91BBE9}.bottom{stroke:#35516B}}
+ @media(prefers-reduced-motion:reduce){.motion{display:none}}
+</style>
+<g clip-path="url(#frame)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<rect x="1" y="1" width="1198" height="354" rx="24" class="bg outline" stroke-width="1.5"/>
+<rect x="651" y="14" width="548" height="329" fill="url(#dotgrid)" opacity=".75"/><ellipse cx="903" cy="177" rx="304" ry="176" fill="url(#halo)"/>
+<!-- Signature / editorial typography -->
+<g transform="translate(43 33)"><rect width="48" height="37" rx="11" fill="#E1EEFE"/><path d="M10 9 17 19 24 9M17 19v10M29 9h10L29 28h10" class="hair" stroke="#3D74B3" stroke-width="2.3"/><text x="62" y="25" font-size="24" font-weight="650" class="ink">Yuan Zhang</text><text x="228" y="25" font-size="16" class="muted">/ AI Research &amp; Engineering</text></g>
+<text x="43" y="133" class="ink" font-size="55" font-weight="730" letter-spacing="-2.5">Perceive. Learn.</text>
+<text x="43" y="198" class="accent" font-size="65" font-weight="750" letter-spacing="-2.6">Build.</text>
+<text x="45" y="234" class="muted" font-size="20">Understanding human signals, building intelligent systems.</text>
+<path d="M44 262H574" class="bottom" stroke-width="1.4"/>
+<g font-size="17" font-weight="600" class="muted"><circle cx="50" cy="283" r="4" fill="#559ED8"/><text x="63" y="289">Multimodal AI</text><circle cx="260" cy="283" r="4" fill="#8D83DB"/><text x="273" y="289">LLM Post-Training</text><circle cx="50" cy="316" r="4" fill="#43B2B1"/><text x="63" y="322">Efficient Serving</text><circle cx="260" cy="316" r="4" fill="#559ED8"/><text x="273" y="322">Agents &amp; RAG</text></g>
+<!-- The signature constellation: signals bend into a learned representation -->
+<g transform="translate(8 0)">
+ <circle cx="878" cy="174" r="122" fill="none" class="orbit" stroke-dasharray="2 8" stroke-width="1.1"/>
+ <circle cx="878" cy="174" r="92" fill="none" class="orbit" opacity=".9" stroke-width="1.2"/>
+ <ellipse cx="878" cy="174" rx="180" ry="73" transform="rotate(-28 878 174)" fill="none" class="orbit" stroke-width="1.1"/>
+ <ellipse cx="878" cy="174" rx="180" ry="73" transform="rotate(29 878 174)" fill="none" class="orbit" stroke-dasharray="5 6" stroke-width="1.1"/>
+ <path id="sig1" d="M624 100C690 100 723 49 778 90S837 146 878 174S981 181 1051 107S1127 74 1170 89" class="hair" stroke="url(#blue)" stroke-width="4"/>
+ <path id="sig2" d="M624 174C649 174 661 138 684 138S716 210 746 210S796 174 878 174S1000 230 1060 179S1136 167 1170 174" class="hair" stroke="url(#violet)" stroke-width="4"/>
+ <path id="sig3" d="M624 247C684 247 709 284 768 249S822 205 878 174S965 174 1027 236S1113 265 1170 255" class="hair" stroke="url(#teal)" stroke-width="4"/>
+ <g fill="none" class="hair" stroke-width="1.05" opacity=".65"><path d="M624 77C690 77 730 31 784 69S837 132 878 174S1004 156 1058 82" stroke="#6EBDE5"/><path d="M624 273C684 273 709 309 779 268S822 218 878 174S966 190 1036 258" stroke="#64C4BB"/><path d="M686 138 716 102M746 210 769 247M1051 107 1089 141M1060 179 1089 141M1060 179 1092 217M1027 236 1092 217" class="fine"/></g>
+ <g stroke-width="1.6" class="node"><circle cx="624" cy="100" r="5"/><circle cx="624" cy="174" r="5"/><circle cx="624" cy="247" r="5"/><circle cx="716" cy="102" r="4.5"/><circle cx="769" cy="247" r="4.5"/><circle cx="1051" cy="107" r="5"/><circle cx="1089" cy="141" r="5.5"/><circle cx="1060" cy="179" r="5"/><circle cx="1092" cy="217" r="5.5"/><circle cx="1170" cy="89" r="5"/><circle cx="1170" cy="174" r="5"/><circle cx="1170" cy="255" r="5"/></g>
+ <circle cx="878" cy="174" r="65" class="core" stroke-width="1.5"/><circle cx="878" cy="174" r="52" fill="none" class="orbit" stroke-width="1" stroke-dasharray="2 4"/>
+ <!-- A signal pulse and connected points inside the core -->
+ <path d="M837 176h14l9-19 13 39 13-55 13 35h21" stroke="url(#blue)" stroke-width="4" class="hair"/><circle cx="837" cy="176" r="3.5" fill="#61B8E8"/><circle cx="921" cy="176" r="3.5" fill="#3475C8"/>
+ <g class="motion"><circle r="5" fill="#438AD3" stroke="#FFF" stroke-width="1.2"><animateMotion dur="7s" repeatCount="indefinite" path="M624 100C690 100 723 49 778 90S837 146 878 174S981 181 1051 107S1127 74 1170 89"/></circle><circle r="5" fill="#8B7FE0" stroke="#FFF" stroke-width="1.2"><animateMotion dur="8s" begin="-2s" repeatCount="indefinite" path="M624 174C649 174 661 138 684 138S716 210 746 210S796 174 878 174S1000 230 1060 179S1136 167 1170 174"/></circle><circle r="5" fill="#39B4AE" stroke="#FFF" stroke-width="1.2"><animateMotion dur="7.5s" begin="-4s" repeatCount="indefinite" path="M624 247C684 247 709 284 768 249S822 205 878 174S965 174 1027 236S1113 265 1170 255"/></circle><circle cx="878" cy="174" r="66" fill="none" stroke="#6AA6DB" opacity=".65"><animate attributeName="r" values="66;81;66" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0;.65" dur="5s" repeatCount="indefinite"/></circle></g>
+ <path d="M653 38.7 Q653.9 44.1 659.3 45 Q653.9 45.9 653 51.3 Q652.1 45.9 646.7 45 Q652.1 44.1 653 38.7Z" fill="#8BADD8"/>
+<path d="M1120 45.6 Q1121.2 52.8 1128.4 54 Q1121.2 55.2 1120 62.4 Q1118.8 55.2 1111.6 54 Q1118.8 52.8 1120 45.6Z" fill="#8BADD8"/>
+<path d="M1079 296.1 Q1079.7 300.3 1083.9 301 Q1079.7 301.7 1079 305.9 Q1078.3 301.7 1074.1 301 Q1078.3 300.3 1079 296.1Z" fill="#8BADD8"/>
+<path d="M708 305 Q709 311 715 312 Q709 313 708 319 Q707 313 701 312 Q707 311 708 305Z" fill="#8BADD8"/>
+<path d="M1171 186.8 Q1171.6 190.4 1175.2 191 Q1171.6 191.6 1171 195.2 Q1170.4 191.6 1166.8 191 Q1170.4 190.4 1171 186.8Z" fill="#8BADD8"/>
+<path d="M792 27.15 Q792.55 30.45 795.85 31 Q792.55 31.55 792 34.85 Q791.45 31.55 788.15 31 Q791.45 30.45 792 27.15Z" fill="#8BADD8"/>
+<path d="M1005 33.8 Q1005.6 37.4 1009.2 38 Q1005.6 38.6 1005 42.2 Q1004.4 38.6 1000.8 38 Q1004.4 37.4 1005 33.8Z" fill="#8BADD8"/>
+ <g font-size="11" font-weight="600" letter-spacing="1.2" class="muted"><text x="624" y="60">SIGNAL</text><text x="878" y="309" text-anchor="middle">REPRESENTATION</text><text x="1170" y="309" text-anchor="end">INTELLIGENCE</text></g>
+</g></g></svg>
