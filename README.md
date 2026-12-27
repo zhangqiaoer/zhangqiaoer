@@ -1,23 +1,22 @@
-<p align="center"><img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/hero-lifecycle.svg" width="100%" alt="Yuan Zhang — From research to real-world AI" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/hero-constellation.svg" width="100%" alt="Yuan Zhang — Perceive. Learn. Build. | Multimodal AI, Post-Training, Efficient Serving, Agents &amp; RAG" /></p>
 
-<h2 align="center">End-to-End AI Research &amp; Engineering</h2>
-<p align="center"><strong>张媛 · Yuan Zhang</strong> &nbsp;·&nbsp; M.S. @ CCNU &nbsp;·&nbsp; Algorithm Intern @ PKU-WIAI (2026)</p>
-<p align="center"><a href="#模型研究">Research</a> &nbsp;·&nbsp; <a href="#模型训练与推理部署">Training &amp; Serving</a> &nbsp;·&nbsp; <a href="#agent-与-ai-应用工程">Agents &amp; Applications</a> &nbsp;·&nbsp; <a href="#数据治理与训练数据建设">Data</a> &nbsp;·&nbsp; <a href="mailto:zhangqiao5e5e@gmail.com">Contact</a></p>
+<p align="center"><strong>张媛 · Yuan Zhang</strong>　·　M.S. @ CCNU　·　AI Algorithm Intern @ PKU-WIAI (2026)</p>
+<p align="center"><a href="#当前研究方向">Focus</a> · <a href="#核心成果">Results</a> · <a href="#模型研究">Research</a> · <a href="#模型训练与推理部署">Training &amp; Serving</a> · <a href="#agent-与-ai-应用工程">Agents &amp; Applications</a> · <a href="#技术栈">Stack</a> · <a href="mailto:zhangqiao5e5e@gmail.com">Email</a></p>
 
-以模型研究与后训练为核心，同时关注模型效率、知识增强及智能体工程。从数据与算法出发，将模型能力转化为可部署、可评测、可集成的 AI 应用系统。
+**从理解人的情绪，到构建可靠的智能系统。** 本科信息安全，研究生阶段从多模态情感感知与知识蒸馏出发，延伸到大模型后训练、分布式推理及智能体工程。希望将数据、模型与应用串成完整研发链路，让模型不仅能够理解和学习，也能高效服务真实任务。
 
-## AI 全链路能力
+## 当前研究方向
 
-| 能力方向 | 技术实践 |
-| :--- | :--- |
-| **Data Engineering · 数据工程** | 数据治理、结构化提取、质量门控与训练语料构建 |
-| **Model Research · 模型研究** | 多模态表征学习、教师–学生蒸馏、缺失信息恢复与状态提取 |
-| **Model Training · 模型训练** | 监督微调、参数高效训练、强化学习、偏好优化与自蒸馏 |
-| **Model Serving · 模型部署** | 多卡分布式训练与推理、模型导出、vLLM Serving、KV Cache 与性能评测 |
-| **Agent Engineering · 智能体工程** | Dify / LangGraph 工作流编排、知识检索、模型与 API 集成 |
-| **AI Applications · 模型应用** | GraphRAG、Text-to-SQL、智能编码、临床证据链质控与文档智能 |
+- **Multimodal Understanding & Distillation** · 多模态鲁棒表征、教师–学生蒸馏、缺失信息恢复与模型状态建模。
+- **LLM Training & Alignment** · 数据治理、监督微调、参数高效训练、强化学习与偏好优化，构建可复现训练和评测链路。
+- **Efficient Inference & Serving** · 多卡分布式部署、张量并行、KV Cache、模型服务化与性能分析。
+- **Agents & Knowledge Engineering** · Dify / LangGraph 工作流、GraphRAG、Text-to-SQL、工具调用与面向业务的 AI 系统开发。
 
-> **Current Focus · [AIHT 2027 课题 1.2](https://yinchao-ms-aiht2027.ms.show/1.2.html)** — Speculative Decoding & On-Policy Distillation：探索投机解码中的拒绝状态提取、在线教师反馈与蒸馏训练，以及模型训练和推理效率的协同优化。
+> **AIHT 2027 · [课题 1.2](https://yinchao-ms-aiht2027.ms.show/1.2.html)** — 面向投机解码在线蒸馏的拒绝状态提取。基于教师–学生知识迁移与策略优化经验，探索投机验证中首个拒绝位置的隐藏状态提取、语义对齐、在线蒸馏和草稿模型更新；结合 vLLM 与 Speculators 评估训练收益与推理开销。
+
+## 核心成果
+
+<img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/impact-constellation.svg" width="100%" alt="PDP: CMU-MOSI text-only Acc-2 87.17%; BW-Med: 71.9% to 77.5% over 757 primary diagnosis samples; Geo-GraphQA: 8.48s to 4.76s over 110 questions; data pipeline: 113094 of 117251 records passed program checks." />
 
 ## 模型研究
 
@@ -27,14 +26,7 @@
 
 **实验设置：** 基于 Self-MM 多模态架构，MOSI / MOSEI 采用 RoBERTa-Large 与 Data2Vec-Audio 编码器，CH-SIMS 采用中文 RoBERTa 与 HuBERT；在 CMU-MOSI、CMU-MOSEI、CH-SIMS 上评估六种模态缺失组合及 0–0.7 的随机缺失率。
 
-<details>
-<summary>查看多层次蒸馏机制图</summary>
-
 <img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/pdp-method.svg" width="100%" alt="Complete-modality frozen teacher and prompted incomplete-modality trainable student, connected by SCD and NCD representation distillation" />
-
-[查看 SVG 源文件](https://github.com/zhangqiaoer/zhangqiaoer/blob/main/assets/pdp-method.svg)
-
-</details>
 
 - **提示引导恢复：** 以可学习模态提示和可见信息为条件，通过特征反演生成缺失模态表征，替代简单填充。
 - **多层次蒸馏：** 样本级对比蒸馏（SCD）约束教师与学生表征，邻域/相似度一致性蒸馏（NCD）保持样本间几何结构。
@@ -54,6 +46,8 @@
 **研究目标：** 解决模态缺失导致的情感理解不足及生成描述与下游预测不一致问题，使模型能够生成可解释的跨模态语义证据，并通过奖励学习优化情感预测。
 
 **实验设置：** 基于 Emotion-LLaMA / MiniGPT-v2 架构与 Qwen2.5-1.5B-Instruct，采用 LoRA 进行参数高效微调；以 CMU-MOSI、CMU-MOSEI 为主要实验语料，支持 CH-SIMS 中文任务适配。
+
+<img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/policy-method.svg" width="100%" alt="Emotion-RL: SFT initialization, group rollouts, reward feedback and policy optimization" />
 
 - **多模态感知建模：** 将音频和视觉特征映射至语言模型空间，通过缺失模态语义想象与结构化情感预测构建可解释推理任务。
 - **奖励设计：** 融合情感任务效用、语义一致性与结构化输出约束，通过组内相对优势优化采样策略。
@@ -85,6 +79,8 @@
 
 **业务场景：** 地质灾害领域的专业知识检索和多跳关系问答，解决自然语言生成 Cypher 时实体选取不稳定、查询路径冗余及响应耗时较高的问题。
 
+<img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/graph-workflow.svg" width="100%" alt="Dify GraphRAG workflow: user question, semantic graph retrieval, conditional routing, evidence-grounded LLM response" />
+
 - **实体与关系检索：** 实体锚定、关系邻居语义检索与证据重排，提高检索针对性。
 - **查询架构优化：** 从自由生成 Cypher 演进为参数化只读查询与受控二跳扩展，减少无效查询及冗余上下文。
 - **工作流编排：** 使用 Dify 串联 HTTP 图检索、`supported` 条件分支、结构化 `records` 注入与回答模型，构建有证据约束的问答链路。[Dify 工作流与 API 接入](https://github.com/zhangqiaoer/semantic-graph-query/blob/main/DIFY_WORKFLOW.md)
@@ -99,14 +95,7 @@
 
 **业务场景：** 面向医院病案编码与医保标准映射，将非标准诊断名称、手术名称和自然语言描述转换为规范临床编码及可追溯的医保映射结果。
 
-<details>
-<summary>查看混合检索与约束选码链路</summary>
-
 <img src="https://raw.githubusercontent.com/zhangqiaoer/zhangqiaoer/refs/heads/main/assets/icd-method.svg" width="100%" alt="Clinical text, rule and hybrid retrieval, candidate-constrained LLM selection, and code and evidence output" />
-
-[查看 SVG 源文件](https://github.com/zhangqiaoer/zhangqiaoer/blob/main/assets/icd-method.svg)
-
-</details>
 
 - **版本化编码体系：** 统一组织疾病（ICD-10）与手术（ICD-9-CM-3）编码，支持国家版和湖北省版，并面向更多版本扩展。
 - **混合召回与约束选码：** 精确匹配优先，结合 BM25、向量召回、RRF 融合与重排，在候选集合内完成 LLM 选码。
@@ -134,6 +123,9 @@
 - **Text-to-SQL · 地质灾害业务数据问答：** 将自然语言转化为结构化数据库查询，基于 Vanna、DDL、业务文档与问答示例构建 RAG 检索上下文，支持数据统计与多表查询。
 - **Document Intelligence · 文档智能与知识工作流：** 面向文档知识检索与写作辅助，集成多级解析、混合检索、HyDE、流式生成与生成工作流。
 
+- **AI Cooking · 对话式料理助手：** 面向日常料理场景的 AI 对话机器人，相关代码与文档正在整理。
+- **Agent & RAG：** 智能体与知识增强应用的独立工程实践，相关仓库正在整理。
+
 ## 数据治理与训练数据建设
 
 ### Clinical Data Pipeline · 大规模医学数据治理
@@ -147,6 +139,15 @@
 **技术栈：** `Python` `Async IO` `JSON` `LLM API`
 
 **处理成果：** 8 份临床病历表共 **117,251 条**，程序质量检查通过 **113,094 条（96.5%）**。
+
+## 可信智能与安全计算
+
+结合信息安全本科背景，持续拓展模型可信性与隐私保护方向。
+
+- **Fake News Detection · 虚假新闻检测：** 面向信息真实性判断的检测研究与工程实践。
+- **Homomorphic Encryption · 同态加密：** 面向密文计算与数据隐私保护的安全技术实践。
+
+以上两项代码仓库正在整理。
 
 ## 教育经历与荣誉
 
